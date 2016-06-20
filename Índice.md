@@ -1,6 +1,6 @@
 ## Documentação
 
-Aqui você encontra a documentação de todas as funcionalidades existentes no tema
+Aqui você encontra a documentação de todas as funcionalidades existentes no tema.
 
 ### Funções
 
