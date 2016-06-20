@@ -4,9 +4,13 @@ Aqui você encontra a documentação de todas as funcionalidades existentes no t
 
 ### Funções
 
-* item
-* item
+* [item](item)
+* [item](item)
+* [item](item)
+* [item](item)
+* [item](item)
 
 ### Helpers
 
-* item
+* [item](item)
+* [item](item)
